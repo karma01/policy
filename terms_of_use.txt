@@ -1,0 +1,72 @@
+Balynce – Terms of Use
+Effective date: 2025‑01‑01
+
+IMPORTANT: PLEASE READ THESE TERMS CAREFULLY. BY DOWNLOADING, ACCESSING, OR USING BALYNCE (THE “APP”), YOU AGREE TO BE BOUND BY THESE TERMS OF USE (THE “TERMS”). IF YOU DO NOT AGREE, DO NOT USE THE APP.
+
+1) Who we are
+- App: Balynce
+- Provider: Karma
+- Contact: karmallcorg@gmail.com
+
+2) Description of the service
+Balynce is a personal finance application that helps you record transactions, budgets, recurring payments, accounts, and related reports. The App is local‑first and can optionally sync data to a server when you sign in.
+
+3) Acceptance of terms
+By creating an account, installing, or using the App, you accept these Terms and our Privacy Policy. If you use the App on behalf of an organization, you represent that you are authorized to bind that organization and “you” includes the organization.
+
+4) Accounts and authentication
+- You may sign in using Firebase Authentication (email/password or supported identity providers). You are responsible for maintaining the confidentiality of your credentials and for all activity under your account.
+- We may suspend or terminate access for violations of these Terms or suspected abuse.
+
+5) Local data and optional sync
+- The App stores your data locally on your device using Hive/SharedPreferences. If you sign in and enable backup/sync, the App may upload a snapshot of your data to our server (typically once per day and on sign‑out, when online). On sign‑in, a server snapshot may be downloaded to initialize your device. Your explicitly selected display/base currency always overrides any server value.
+- We may change sync frequency or mechanisms reasonably without notice to improve reliability.
+
+6) User content and responsibilities
+- You retain ownership of the data you enter in the App. You grant us a limited license to store and process that data solely for the purpose of providing backup/sync and App functionality.
+- You are responsible for ensuring that your use of the App and the content you upload complies with applicable laws (no unlawful or infringing content).
+
+7) Prohibited uses
+You agree not to: (a) reverse engineer, decompile, or otherwise attempt to access source code; (b) use the App to store or transmit malicious code; (c) attempt to gain unauthorized access to our systems; (d) use the App for any illegal purpose; (e) resell, sublicense, or otherwise exploit the App except as permitted by these Terms.
+
+8) Subscriptions, payments, and refunds
+- Certain features may require a paid subscription (“Premium”). Pricing and features are described in‑app. Subscriptions may be billed through the platform store or our payment provider.
+- Unless required by law or the store’s policies, fees are non‑refundable. You can manage or cancel your subscription via the store account settings.
+
+9) Third‑party services
+The App may rely on third parties such as Firebase Authentication, Google Sign‑In, and ExchangeRate.host (plus a currency plugin fallback) for certain features. Your use of those services is subject to their terms and privacy policies.
+
+10) Financial disclaimer (no professional advice)
+The App is provided for informational and personal budgeting purposes only and does not constitute financial, investment, tax, or legal advice. You are solely responsible for financial decisions made using information from the App.
+
+11) Accuracy of data and exchange rates
+- Amounts, balances, and reports are derived from data you enter. You are responsible for the accuracy of entries.
+- Exchange rates are fetched from third‑party sources and may be delayed, inaccurate, or unavailable. We provide rates on an “as is” basis without warranties.
+
+12) Intellectual property
+The App, including its design, logos, text, and code, is owned by me or its licensors and is protected by intellectual property laws. You obtain a personal, revocable, non‑exclusive, non‑transferable license to use the App in accordance with these Terms.
+
+13) Termination
+You may stop using the App at any time. We may suspend or terminate your access if you violate these Terms or if we discontinue the App. Upon termination, your license to use the App ends. You may delete local data by uninstalling the App; you can request deletion of cloud backups as described in the Privacy Policy.
+
+14) Disclaimers
+THE APP IS PROVIDED “AS IS” AND “AS AVAILABLE” WITHOUT WARRANTIES OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON‑INFRINGEMENT. WE DO NOT WARRANT THAT THE APP WILL BE UNINTERRUPTED OR ERROR‑FREE.
+
+15) Limitation of liability
+TO THE MAXIMUM EXTENT PERMITTED BY LAW, Developed by Karma AND ITS AFFILIATES, OFFICERS, EMPLOYEES, AND AGENTS WILL NOT BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, EXEMPLARY, OR PUNITIVE DAMAGES, OR ANY LOSS OF DATA, PROFITS, OR REVENUE, ARISING FROM OR RELATED TO YOUR USE OF THE APP, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES. OUR TOTAL LIABILITY FOR ANY CLAIMS RELATING TO THE APP SHALL NOT EXCEED THE GREATER OF (A) THE AMOUNT YOU PAID US IN THE 12 MONTHS PRECEDING THE CLAIM OR (B) USD $10.
+
+16) Indemnification
+You agree to indemnify and hold harmless Developed by Karma and its affiliates, officers, employees, and agents from any claims, damages, liabilities, costs, or expenses arising from your use of the App or violation of these Terms.
+
+17) Governing law and venue
+These Terms are governed by the laws of Nepal, excluding its conflict‑of‑law rules. You agree to the exclusive jurisdiction of the courts located in Kathmandu for disputes arising out of or relating to these Terms or the App.
+
+18) Changes to these Terms
+We may update these Terms from time to time. If we make material changes, we will notify you by updating the “Effective date” and/or providing an in‑app notice. Your continued use of the App after changes take effect constitutes acceptance of the updated Terms.
+
+19) Contact
+Questions about these Terms? Contact us at: karmallcorg@gmail.com
+
+Appendix – Platform terms
+Your use of the App may also be subject to terms of the app store/platform through which you obtained it. Where platform terms conflict with these Terms, the platform terms may control solely for the conflicting portion.
+

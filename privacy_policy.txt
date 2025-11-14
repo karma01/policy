@@ -1,0 +1,89 @@
+Balynce – Privacy Policy
+Effective date: 2025‑01‑01
+
+This Privacy Policy explains how Balynce collects, uses, stores, and shares information when you use it. By using the App, you consent to the practices described here.
+
+1) Who we are
+- App: Balynce
+- Developer/Controller:Karma
+- Contact: karmallcorg@gmail.com
+
+2) What we collect
+The App is designed to be local‑first. Most data is stored on your device and never leaves it unless you choose to sign in and enable backup/sync.
+
+Account and profile
+- Authentication: Email address and basic account identifiers from Firebase Authentication (and, if used, Google Sign‑In).
+- Optional profile name (if you enter it in the App).
+
+Financial data you enter
+- Transactions, categories, budgets, recurring payments, accounts, balances, parties/people and related notes and attachments you add.
+
+Device and app data
+- Local preferences (appearance, language, formatting, currency, date/time settings), analytics opt‑ins (if any), and one‑time onboarding flags stored in SharedPreferences/Hive.
+- Optional coarse location (country only) if you grant location permission; used once at cold start to preselect your main currency and regional defaults. We do not track your location continuously.
+
+Third‑party service data
+- Exchange rates: The App may call ExchangeRate.host (and a currency plugin fallback) to fetch currency symbols and conversion rates.
+- Advertising: The App may initialize a mobile ads SDK to show ads. Ads networks may collect device identifiers and basic usage info as per their policies.
+
+3) How we use information
+- Provide and maintain core features (record transactions, budgets, reports).
+- Display amounts in your chosen currency and format (including start/end symbol placement).
+- Optional backup/sync: If signed in, a copy of your data may be uploaded to the server (see Section 5) typically no more than once per day, and again on sign‑out to ensure your latest changes are backed up.
+- Improve reliability and safety (e.g., preventing data loss, fraud/abuse prevention for cloud features).
+
+4) Local‑first storage
+- Primary storage is on your device using Hive/SharedPreferences. Clearing app data or uninstalling the App removes local data.
+- Cloud Firestore offline cache is disabled; the App does not rely on Firestore’s local persistence.
+
+5) Cloud backup and sync
+- If you sign in, the App may upload an encrypted or structured snapshot of your data to our backend so it can be restored across devices. Per current implementation, sync occurs at most once per day in the background and again on sign‑out (when online) to ensure your latest changes are saved.
+- On next sign‑in, a server snapshot can be downloaded and used to initialize your device, after which the App runs from local storage for speed. Your explicit, local currency choice (from onboarding or Settings) always overrides any currency coming from the server.
+- We do not sell your data. We only use it to provide backup/sync and to operate the App.
+
+6) Location information 
+- The App may request location permission once at cold start to detect your country and choose a suitable default currency. If you deny permission, you can still select currency manually. No continuous location tracking is performed.
+
+7) Third‑party services and links
+- Firebase Authentication (Google LLC): sign‑in and account management.
+- Google Sign‑In (if used): federated login.
+- ExchangeRate.host: currency symbols and daily exchange rates.
+- Currency Converter Pro plugin
+- Mobile ads SDK.
+Each third‑party service processes data under its own privacy policy.
+
+8) Children’s privacy
+The App is not directed to children under 13. Do not use the App if you do not meet the minimum age requirements.
+
+9) Data security
+- Local data is stored on your device. Protect your device with a passcode and OS security features.
+- Cloud backups are transmitted over TLS. We take reasonable technical and organizational measures to protect data, but no method of transmission or storage is completely secure.
+
+10) Data retention
+- Local data: retained until you delete it or uninstall the App.
+- Cloud backups: retained while your account is active. You may request deletion (see “Your rights”). Backups may persist in server logs for a limited period for security and recovery.
+
+11) Your rights
+Subject to your local laws, you may have the right to access, correct, export, or delete your personal data.
+- Local data: delete it in‑app or uninstall the App.
+- Cloud backup: contact us to request deletion, or use any in‑app account deletion/export tools if provided.
+
+12) International transfers
+If you use the App from outside the country where our servers are located, your information may be transferred across borders. We apply appropriate safeguards where required by law.
+
+13) Changes to this policy
+We may update this Policy from time to time. Material changes will be highlighted in‑app or on our website. Continued use of the App after changes means you accept the updated Policy.
+
+14) Contact
+Questions or requests? Contact us at: karmallcorg@gmail.com
+
+App permissions summary 
+- Location (When in Use): Optional; used once at cold start for country‑based defaults.
+- Photos/Media (if you attach receipts/images): Optional; used to attach files to transactions.
+
+Key configuration summary (informative)
+- Local storage: Hive + SharedPreferences
+- Backup/Sync: once per day automatically, and on sign‑out when online
+- Exchange rates: refreshed at most daily and cached
+- Ads: follows platform policiess
+
